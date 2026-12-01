@@ -1,0 +1,77 @@
+W41IT DAILY REPORT
+Date: 2026-12-01
+Week: 2026-W49
+==========================================
+
+OVERALL STATUS
+  Status             : HEALTHY
+
+FRONTEND
+  Uptime             : 100.00%
+  Successful checks  : 288 / 288
+  Average response   : 277 ms
+
+DATABASE
+  Uptime             : 100.00%
+  Successful checks  : 288 / 288
+  Average response   : 144 ms
+
+STORAGE
+  Data stored        : 13.36 GB 
+  Object count       : 431
+  Media availability : 100.00%
+  Average response   : 109 ms
+  Worst response     : 99 ms
+
+ANALYTICS
+  Visits             : 0
+  Average load time  : Unknown ms
+
+INCIDENTS
+  13:55:02 - video-media UNSTABLE (3/5, avg 175ms, samples=284,119,124,FAIL,FAIL)
+  14:20:03 - video-media UNSTABLE (4/5, avg 144ms, samples=96,211,FAIL,149,121)
+  14:30:04 - video-media UNSTABLE (3/5, avg 170ms, samples=245,FAIL,163,FAIL,102)
+  14:35:14 - video-media UNSTABLE (3/5, avg 116ms, samples=139,FAIL,FAIL,114,95)
+  14:40:03 - video-media UNSTABLE (4/5, avg 161ms, samples=115,200,136,196,FAIL)
+  15:00:03 - video-media UNSTABLE (3/5, avg 166ms, samples=214,FAIL,174,FAIL,110)
+  15:05:02 - video-media UNSTABLE (4/5, avg 156ms, samples=197,188,134,106,FAIL)
+  15:15:02 - video-media UNSTABLE (4/5, avg 176ms, samples=162,178,207,157,FAIL)
+  15:35:02 - video-media UNSTABLE (4/5, avg 126ms, samples=143,FAIL,139,105,118)
+  15:40:16 - video-media UNSTABLE (4/5, avg 174ms, samples=163,107,112,315,FAIL)
+  15:50:03 - video-media UNSTABLE (4/5, avg 149ms, samples=130,FAIL,154,128,185)
+  15:55:03 - video-media UNSTABLE (4/5, avg 163ms, samples=118,FAIL,134,250,153)
+  16:00:02 - video-media UNSTABLE (4/5, avg 145ms, samples=121,142,133,184,FAIL)
+  16:05:03 - video-media UNSTABLE (4/5, avg 117ms, samples=116,121,141,FAIL,93)
+  16:15:02 - video-media UNSTABLE (3/5, avg 155ms, samples=186,137,FAIL,FAIL,142)
+  16:45:21 - video-media UNSTABLE (4/5, avg 112ms, samples=125,112,112,100,FAIL)
+  16:55:03 - video-media UNSTABLE (4/5, avg 146ms, samples=171,97,202,116,FAIL)
+  17:10:02 - video-media UNSTABLE (4/5, avg 164ms, samples=189,FAIL,217,127,123)
+  17:20:02 - video-media UNSTABLE (4/5, avg 170ms, samples=245,135,152,FAIL,148)
+  17:40:03 - video-media UNSTABLE (4/5, avg 128ms, samples=115,96,120,182,FAIL)
+  17:45:02 - video-media UNSTABLE (4/5, avg 147ms, samples=143,185,FAIL,114,146)
+  17:55:02 - video-media UNSTABLE (4/5, avg 128ms, samples=133,FAIL,130,107,145)
+  18:05:03 - video-media UNSTABLE (4/5, avg 160ms, samples=FAIL,168,176,173,123)
+  18:25:03 - video-media UNSTABLE (4/5, avg 117ms, samples=FAIL,101,133,124,111)
+  18:35:03 - video-media UNSTABLE (4/5, avg 131ms, samples=149,FAIL,97,104,177)
+  19:00:03 - video-media UNSTABLE (4/5, avg 182ms, samples=FAIL,228,157,169,175)
+  19:05:02 - video-media UNSTABLE (4/5, avg 156ms, samples=FAIL,109,151,156,208)
+  19:25:03 - video-media UNSTABLE (4/5, avg 169ms, samples=218,88,183,188,FAIL)
+  19:45:03 - video-media UNSTABLE (3/5, avg 612ms, samples=FAIL,FAIL,925,482,431)
+  19:50:03 - video-media UNSTABLE (4/5, avg 240ms, samples=FAIL,126,189,523,122)
+  20:10:02 - video-media UNSTABLE (4/5, avg 125ms, samples=109,FAIL,137,113,143)
+  20:15:04 - video-media UNSTABLE (3/5, avg 157ms, samples=215,FAIL,103,FAIL,155)
+  20:30:03 - video-media UNSTABLE (4/5, avg 341ms, samples=505,238,FAIL,180,442)
+  21:20:04 - video-media UNSTABLE (4/5, avg 313ms, samples=832,154,107,160,FAIL)
+  21:25:03 - video-media UNSTABLE (4/5, avg 363ms, samples=970,183,176,FAIL,123)
+  21:50:03 - video-media UNSTABLE (4/5, avg 211ms, samples=151,426,144,FAIL,125)
+  22:25:03 - video-media UNSTABLE (4/5, avg 308ms, samples=FAIL,419,432,114,269)
+  22:35:03 - video-media UNSTABLE (4/5, avg 238ms, samples=455,FAIL,169,183,147)
+  22:40:03 - video-media UNSTABLE (4/5, avg 293ms, samples=414,157,134,FAIL,467)
+  22:55:02 - video-media UNSTABLE (4/5, avg 120ms, samples=122,FAIL,143,124,94)
+  23:15:15 - video-media UNSTABLE (4/5, avg 182ms, samples=FAIL,95,411,92,130)
+  23:20:04 - video-media UNSTABLE (4/5, avg 141ms, samples=181,156,FAIL,132,95)
+  23:25:03 - video-media UNSTABLE (4/5, avg 333ms, samples=879,FAIL,129,215,109)
+  23:50:03 - video-media UNSTABLE (4/5, avg 174ms, samples=146,163,200,190,FAIL)
+
+==========================================
+Generated: 2026-12-01 23:57:03
